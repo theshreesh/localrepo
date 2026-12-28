@@ -1,0 +1,19 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font: 16px/1.5 system-ui, sans-serif;
+	color: #1f2937;
+	background: #f8fafc;
+}
+
+a {
+	color: #2563eb;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
